@@ -4,11 +4,11 @@ The url prefix is ADDR/api/v1 where ADDR is the address that the database is run
 
 All APIs will return http status code 200 if successful and 400 if failed.  
 
-get /services  
-	action:query active services  
-	return:  
-		success: a list of active services in json format  
-		failed:reasons  
+>get /services  
+action:query active services  
+return:  
+    		success: a list of active services in json format  
+    		failed:reasons  
 
 post /services  
 	action:register a service  
