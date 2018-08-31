@@ -1,3 +1,5 @@
+The schema of task if defined as:  
+
 Field       | Type     | Required to post
 --- | --- | --- 
 id          | int      | No (database will create this field)
@@ -13,3 +15,20 @@ submitted   | str      | No
 last_updated| str      | No
 comment     | list     | No
 user        | str      | No
+
+Example python codes for posting skeletonize task to database:  
+
+```python
+from neutuse import post_task
+
+addr = 'http://127.0.0.1:5000'
+
+task = {
+'type': 'dvid',
+'name': 'skeletonzie',
+'config': {'input': url_for_body_in_dvid, 'force_update': True, 'bodyid':1}
+}
+
+post_task(addr, task)
+}
+```
