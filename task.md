@@ -30,5 +30,5 @@ task = {
 }
 
 post_task(addr, task)
-}
+
 ```
