@@ -5,6 +5,6 @@ Command:
 `
   
 **ADDR**: Address that the data base is running, default is 127.0.0.1:5000.  
-**NAME**: The name of the process to run. Currently, only **skeletonize** is available.  
+**NAME**: The name of the process to run. Currently, only **_skeletonize_** is available.  
 **NUMBER**: Numbers of workers.  
 **LOG**: Log file.
