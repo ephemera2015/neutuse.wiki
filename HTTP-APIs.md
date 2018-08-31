@@ -59,7 +59,7 @@ post /tasks
   * failed:reasons  
 
 post /tasks/\<id\>/status/\<status\>  
-* action: update status  
+* action: update status, status should be 'processing', 'failed' or 'done'  
 * return:   
   * success:updated task  
   * failed:reasons  
