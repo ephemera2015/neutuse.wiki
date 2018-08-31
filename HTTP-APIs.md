@@ -17,7 +17,7 @@ post /services
   * success:the created service in json format  
   * failed:reasons  
  
-post /services/<id>/pulse  
+post /services/\<id\>/pulse  
 * action:notify the task manager that the service with id is active  
 * return:  
   * success:the service in json format  
@@ -33,22 +33,22 @@ get /tasks
   * get /tasks  
   * get /tasks?id=1&status=processing   
 
-get /tasks/<id>  
+get /tasks/\<id\>  
 * action: query task  
 * return:   
   * success: task  in json format  
   * failed: reasons  
   
-get /tasks/<id>/<property>  
+get /tasks/\<id\>/\<property\>  
 * action: query property  
 * return:    
   * success:property  in json format  
   * failed:reasons  
 
-get /tasks/top/<type>/<name>/<cnt>  
+get /tasks/top/\<type\>/\<name\>/\<cnt\>  
 * action: query top tasks  
 * return:    
-  * success: top n (n<=cnt) tasks list in json format  
+  * success: top n (n<=cnt, based on their priority) tasks list in json format  
   * failed: reasons  
 
 post /tasks  
@@ -58,13 +58,13 @@ post /tasks
   * success:created task  
   * failed:reasons  
 
-post /tasks/<id>/status/<status>  
+post /tasks/\<id\>/status/\<status\>  
 * action: update status  
 * return:   
   * success:updated task  
   * failed:reasons  
 
-post /tasks/<id>/comments  
+post /tasks/\<id\>/comments  
 * action: add comment  
 * accept: json format comment  
 * return:   
