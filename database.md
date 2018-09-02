@@ -11,4 +11,4 @@ The command is:
 **LOG**: Log file. 
 
 
-When the database if running, you can open monitor the system via url: ADDR/client. If you use default ADDR option to run the database, this url should be http://127.0.0.1:5000/client 
+When the database if running, you can monitor the system via url: ADDR/client. If you use default ADDR option to run the database, this url should be http://127.0.0.1:5000/client 
