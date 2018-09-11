@@ -11,8 +11,8 @@ status      | string   | No
 priority    | int      | No
 life_span   | float    | No
 max_tries   | int      | No
-submitted   | str      | No
-last_updated| str      | No
+submitted   | str      | No (managed by database)
+last_updated| str      | No (managed by database)
 comment     | list     | No
 user        | str      | No
 
