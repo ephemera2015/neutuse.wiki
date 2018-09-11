@@ -10,6 +10,12 @@ get /services
   * success: a list of active services in json format  
   * failed:reasons  
 
+get /services/\<id\>  
+* action:query service by id  
+* return:  
+  * success: service in json format  
+  * failed:reasons 
+
 post /services  
 * action:register a service  
 * accept:{‘type’:type, ‘name’:name} in json format  
