@@ -7,10 +7,10 @@ type        | str      | Yes
 name        | str      | Yes
 description | str      | No
 config      | dict     | Yes
-status      | string   | No
-priority    | int      | No
-life_span   | float    | No
-max_tries   | int      | No
+status      | string   | No (managed by database)
+priority    | int      | No (Greater value means higher priority)
+life_span   | int      | No (Seconds)
+max_tries   | int      | No 
 submitted   | str      | No (managed by database)
 last_updated| str      | No (managed by database)
 comment     | list     | No
